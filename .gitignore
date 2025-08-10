@@ -1,0 +1,36 @@
+# Maven build output
+target/
+
+# IDEs and editors
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+*.swp
+*.swo
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
+# Docker
+**/.dockerignore
+
+# Java
+*.class
+hs_err_pid*
+
+# Generated files
+dependency-reduced-pom.xml
+
+# Reports
+*.csv
+*.json
